@@ -15,7 +15,7 @@ jobs:
 
     steps:
       - name: Checkout Code
-        uses: actions/checkout@b4ffde65f43974241556e3740474545000443e06
+        uses: actions/checkout@v4
 
       # 1. Quét lỗi cú pháp Markdown
       - name: Markdown Linting
